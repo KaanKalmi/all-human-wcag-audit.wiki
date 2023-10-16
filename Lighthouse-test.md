@@ -7,7 +7,11 @@ Er mist een alt attribute bij de Manga covers, dit zorgt ervoor dat blinde mense
 
 **Punt 2:**
 Mangasee123 mist een waarneembaar link qua tekst. dit zijn namelijk plaatjes op de site en hierdoor kunnen screenreaders de links niet lezen.
+Hiervoor moet je een 'href' gebruiken in de <a> 
 
-Contrast:
+**Best practices:**
+Je kan niet inzoomen in de site, omdat de scalability op no staat. Dit zorgt ervoor dat mensen die slecht zien niet kunnen lezen op je site zonder screen reader.
+
+**Contrast:**
 Er is een slechte combinatie gemaakt tussen de background en foreground kleuren, dit zorgt ervoor dat mensen die kleurenblind zijn minder goed kunnen lezen.
 Dit kan je fixen door gewoon een betere kleuren combinatie te gebruiken.
