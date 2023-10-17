@@ -1,3 +1,5 @@
+# Snel navigeren
+
 [Lighthouse test](https://github.com/KaanKalmi/all-human-wcag-audit/wiki/Lighthouse-test)
 
 [Keyboard test](https://github.com/KaanKalmi/all-human-wcag-audit/wiki/Keyboard-test)
