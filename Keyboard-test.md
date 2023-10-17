@@ -1,0 +1,1 @@
+De [TAB] functie werkt niet op MangaSee123, het staat dan stil bij de home button en kan niet naar andere opties op de  site zoals new chapters, subscription feed etc.
