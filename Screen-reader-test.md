@@ -1,6 +1,8 @@
 * Geen enkel image bevat een alt attribute, dus ook geen alt tekst.
 
-*
+* Het bevat wel ARIA labels in CSS, maar ik weet niet precies waar het hoort te staan in HTML. 
+![image](https://github.com/KaanKalmi/all-human-wcag-audit/assets/144000125/6d6d1ef6-a5c8-4f91-9981-4275b5ec38e2)
+^Ik snap hier niks van
 
 * Sommige controls bevatten de role attribute, maar geen aria-checked attribute. (bijvoorbeeld de button functie heeft een role maar geen aria-checked)
 
