@@ -1,4 +1,9 @@
-## Feedback van Luuk:
+### presentatie:
+
+Het verliep vrij soepel, ik ging er snel doorheen. Luuk heeft wel mijn keyboard test verbeterd en feedback gegeven op mijn woord keuze in mn wiki en gebruik van aria label of het wel of niet goed was.
+
+
+### Feedback van Luuk:
 
 Het is voornamelijk goed gegaan met alles, ik moest alleen paar woorden veranderen (dus ipv section een blok).
 
